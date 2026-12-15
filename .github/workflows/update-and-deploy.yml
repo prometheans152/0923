@@ -1,16 +1,16 @@
-name: Update CWA Station & Forecast Data and Deploy to GitHub Pages
+name: Update CWA Station & Forecast Data and Deploy
 
 on:
   schedule:
-    # Run every 30 minutes to fetch latest weather observations and 7-day regional forecast
-    - cron: '*/30 * * * *'
+    # Run hourly at minute :05 to fetch latest weather observations and 7-day regional forecast
+    - cron: '5 * * * *'
   push:
     branches:
       - main
   workflow_dispatch: # Allows manual trigger from GitHub Actions tab
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -19,17 +19,17 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
+        with:
+          ref: main
 
       - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
@@ -49,16 +49,54 @@ jobs:
           pytest -v
           node --check docs/app.js
 
+      - name: Commit and push live snapshot to main (triggers Vercel deployment)
+        run: |
+          eval "$(python - <<'PY'
+          import json, shlex
+          with open("docs/data/stations.json", encoding="utf-8") as f:
+              st = json.load(f).get("metadata", {})
+          with open("docs/data/forecast.json", encoding="utf-8") as f:
+              fc = json.load(f).get("metadata", {})
+          print(f"ST_MODE={shlex.quote(str(st.get('build_mode', '')))}")
+          print(f"FC_MODE={shlex.quote(str(fc.get('build_mode', '')))}")
+          print(f"OBS_TIME={shlex.quote(str(st.get('observation_time', '')))}")
+          PY
+          )"
+
+          if [ "$ST_MODE" != "live_cwa_api" ] || [ "$FC_MODE" != "live_cwa_api" ]; then
+            echo "[WARN] Skipping commit because snapshot is not live (stations=$ST_MODE, forecast=$FC_MODE)."
+            exit 0
+          fi
+
+          git add data.db docs/data/stations.json docs/data/forecast.json
+          if git diff --cached --quiet; then
+            echo "[INFO] No snapshot changes to commit."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(data): refresh CWA snapshot (${OBS_TIME})"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
       - name: Setup GitHub Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
         with:
           enablement: true
 
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
         with:
           path: 'docs/'
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
