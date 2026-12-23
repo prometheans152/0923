@@ -2,7 +2,7 @@
   "metadata": {
     "source": "CWA F-C0032-003 (一般天氣預報-七天天氣預報)",
     "source_dataset": "F-C0032-003",
-    "generated_at": "2026-12-23T00:19:38.139311+00:00",
+    "generated_at": "2026-12-23T07:02:31.623503+00:00",
     "total_regions": 6,
     "total_records": 42,
     "regions": [
@@ -28,61 +28,61 @@
     {
       "regionName": "北部地區",
       "dataDate": "2026-12-23",
-      "mint": 15.0,
+      "mint": 19.0,
       "maxt": 25.0
     },
     {
       "regionName": "北部地區",
       "dataDate": "2026-12-24",
-      "mint": 17.0,
-      "maxt": 25.0
+      "mint": 18.0,
+      "maxt": 26.0
     },
     {
       "regionName": "北部地區",
       "dataDate": "2026-12-25",
-      "mint": 13.0,
+      "mint": 12.0,
       "maxt": 20.0
     },
     {
       "regionName": "北部地區",
       "dataDate": "2026-12-26",
       "mint": 10.0,
-      "maxt": 14.0
+      "maxt": 13.0
     },
     {
       "regionName": "北部地區",
       "dataDate": "2026-12-27",
-      "mint": 10.0,
+      "mint": 9.0,
       "maxt": 15.0
     },
     {
       "regionName": "北部地區",
       "dataDate": "2026-12-28",
-      "mint": 11.0,
-      "maxt": 20.0
+      "mint": 8.0,
+      "maxt": 21.0
     },
     {
       "regionName": "北部地區",
       "dataDate": "2026-12-29",
-      "mint": 12.0,
+      "mint": 14.0,
       "maxt": 22.0
     },
     {
       "regionName": "中部地區",
       "dataDate": "2026-12-23",
-      "mint": 16.0,
+      "mint": 19.0,
       "maxt": 26.0
     },
     {
       "regionName": "中部地區",
       "dataDate": "2026-12-24",
-      "mint": 17.0,
-      "maxt": 27.0
+      "mint": 18.0,
+      "maxt": 28.0
     },
     {
       "regionName": "中部地區",
       "dataDate": "2026-12-25",
-      "mint": 15.0,
+      "mint": 14.0,
       "maxt": 24.0
     },
     {
@@ -95,37 +95,37 @@
       "regionName": "中部地區",
       "dataDate": "2026-12-27",
       "mint": 10.0,
-      "maxt": 18.0
+      "maxt": 17.0
     },
     {
       "regionName": "中部地區",
       "dataDate": "2026-12-28",
-      "mint": 12.0,
+      "mint": 9.0,
       "maxt": 22.0
     },
     {
       "regionName": "中部地區",
       "dataDate": "2026-12-29",
-      "mint": 13.0,
-      "maxt": 23.0
+      "mint": 14.0,
+      "maxt": 24.0
     },
     {
       "regionName": "南部地區",
       "dataDate": "2026-12-23",
-      "mint": 18.0,
+      "mint": 21.0,
       "maxt": 27.0
     },
     {
       "regionName": "南部地區",
       "dataDate": "2026-12-24",
-      "mint": 18.0,
-      "maxt": 28.0
+      "mint": 20.0,
+      "maxt": 29.0
     },
     {
       "regionName": "南部地區",
       "dataDate": "2026-12-25",
       "mint": 16.0,
-      "maxt": 27.0
+      "maxt": 28.0
     },
     {
       "regionName": "南部地區",
@@ -137,43 +137,43 @@
       "regionName": "南部地區",
       "dataDate": "2026-12-27",
       "mint": 12.0,
-      "maxt": 21.0
+      "maxt": 19.0
     },
     {
       "regionName": "南部地區",
       "dataDate": "2026-12-28",
-      "mint": 14.0,
+      "mint": 12.0,
       "maxt": 23.0
     },
     {
       "regionName": "南部地區",
       "dataDate": "2026-12-29",
-      "mint": 15.0,
-      "maxt": 24.0
+      "mint": 16.0,
+      "maxt": 25.0
     },
     {
       "regionName": "東北部地區",
       "dataDate": "2026-12-23",
-      "mint": 16.0,
-      "maxt": 24.0
-    },
-    {
-      "regionName": "東北部地區",
-      "dataDate": "2026-12-24",
-      "mint": 18.0,
+      "mint": 20.0,
       "maxt": 23.0
     },
     {
       "regionName": "東北部地區",
+      "dataDate": "2026-12-24",
+      "mint": 19.0,
+      "maxt": 22.0
+    },
+    {
+      "regionName": "東北部地區",
       "dataDate": "2026-12-25",
-      "mint": 14.0,
-      "maxt": 21.0
+      "mint": 13.0,
+      "maxt": 20.0
     },
     {
       "regionName": "東北部地區",
       "dataDate": "2026-12-26",
       "mint": 10.0,
-      "maxt": 15.0
+      "maxt": 14.0
     },
     {
       "regionName": "東北部地區",
@@ -184,26 +184,26 @@
     {
       "regionName": "東北部地區",
       "dataDate": "2026-12-28",
-      "mint": 11.0,
-      "maxt": 19.0
+      "mint": 9.0,
+      "maxt": 18.0
     },
     {
       "regionName": "東北部地區",
       "dataDate": "2026-12-29",
-      "mint": 12.0,
+      "mint": 13.0,
       "maxt": 21.0
     },
     {
       "regionName": "東部地區",
       "dataDate": "2026-12-23",
-      "mint": 19.0,
-      "maxt": 24.0
+      "mint": 21.0,
+      "maxt": 23.0
     },
     {
       "regionName": "東部地區",
       "dataDate": "2026-12-24",
       "mint": 20.0,
-      "maxt": 23.0
+      "maxt": 24.0
     },
     {
       "regionName": "東部地區",
@@ -221,25 +221,25 @@
       "regionName": "東部地區",
       "dataDate": "2026-12-27",
       "mint": 12.0,
-      "maxt": 15.0
+      "maxt": 14.0
     },
     {
       "regionName": "東部地區",
       "dataDate": "2026-12-28",
-      "mint": 13.0,
-      "maxt": 18.0
+      "mint": 12.0,
+      "maxt": 19.0
     },
     {
       "regionName": "東部地區",
       "dataDate": "2026-12-29",
-      "mint": 15.0,
-      "maxt": 21.0
+      "mint": 16.0,
+      "maxt": 22.0
     },
     {
       "regionName": "東南部地區",
       "dataDate": "2026-12-23",
-      "mint": 20.0,
-      "maxt": 25.0
+      "mint": 22.0,
+      "maxt": 24.0
     },
     {
       "regionName": "東南部地區",
@@ -256,87 +256,87 @@
     {
       "regionName": "東南部地區",
       "dataDate": "2026-12-26",
-      "mint": 14.0,
+      "mint": 15.0,
       "maxt": 19.0
     },
     {
       "regionName": "東南部地區",
       "dataDate": "2026-12-27",
       "mint": 14.0,
-      "maxt": 18.0
+      "maxt": 17.0
     },
     {
       "regionName": "東南部地區",
       "dataDate": "2026-12-28",
-      "mint": 15.0,
-      "maxt": 21.0
+      "mint": 14.0,
+      "maxt": 22.0
     },
     {
       "regionName": "東南部地區",
       "dataDate": "2026-12-29",
-      "mint": 17.0,
-      "maxt": 23.0
+      "mint": 18.0,
+      "maxt": 24.0
     }
   ],
   "rows": [
     {
       "regionName": "北部地區",
       "dataDate": "2026-12-23",
-      "mint": 15.0,
+      "mint": 19.0,
       "maxt": 25.0
     },
     {
       "regionName": "北部地區",
       "dataDate": "2026-12-24",
-      "mint": 17.0,
-      "maxt": 25.0
+      "mint": 18.0,
+      "maxt": 26.0
     },
     {
       "regionName": "北部地區",
       "dataDate": "2026-12-25",
-      "mint": 13.0,
+      "mint": 12.0,
       "maxt": 20.0
     },
     {
       "regionName": "北部地區",
       "dataDate": "2026-12-26",
       "mint": 10.0,
-      "maxt": 14.0
+      "maxt": 13.0
     },
     {
       "regionName": "北部地區",
       "dataDate": "2026-12-27",
-      "mint": 10.0,
+      "mint": 9.0,
       "maxt": 15.0
     },
     {
       "regionName": "北部地區",
       "dataDate": "2026-12-28",
-      "mint": 11.0,
-      "maxt": 20.0
+      "mint": 8.0,
+      "maxt": 21.0
     },
     {
       "regionName": "北部地區",
       "dataDate": "2026-12-29",
-      "mint": 12.0,
+      "mint": 14.0,
       "maxt": 22.0
     },
     {
       "regionName": "中部地區",
       "dataDate": "2026-12-23",
-      "mint": 16.0,
+      "mint": 19.0,
       "maxt": 26.0
     },
     {
       "regionName": "中部地區",
       "dataDate": "2026-12-24",
-      "mint": 17.0,
-      "maxt": 27.0
+      "mint": 18.0,
+      "maxt": 28.0
     },
     {
       "regionName": "中部地區",
       "dataDate": "2026-12-25",
-      "mint": 15.0,
+      "mint": 14.0,
       "maxt": 24.0
     },
     {
@@ -349,37 +349,37 @@
       "regionName": "中部地區",
       "dataDate": "2026-12-27",
       "mint": 10.0,
-      "maxt": 18.0
+      "maxt": 17.0
     },
     {
       "regionName": "中部地區",
       "dataDate": "2026-12-28",
-      "mint": 12.0,
+      "mint": 9.0,
       "maxt": 22.0
     },
     {
       "regionName": "中部地區",
       "dataDate": "2026-12-29",
-      "mint": 13.0,
-      "maxt": 23.0
+      "mint": 14.0,
+      "maxt": 24.0
     },
     {
       "regionName": "南部地區",
       "dataDate": "2026-12-23",
-      "mint": 18.0,
+      "mint": 21.0,
       "maxt": 27.0
     },
     {
       "regionName": "南部地區",
       "dataDate": "2026-12-24",
-      "mint": 18.0,
-      "maxt": 28.0
+      "mint": 20.0,
+      "maxt": 29.0
     },
     {
       "regionName": "南部地區",
       "dataDate": "2026-12-25",
       "mint": 16.0,
-      "maxt": 27.0
+      "maxt": 28.0
     },
     {
       "regionName": "南部地區",
@@ -391,43 +391,43 @@
       "regionName": "南部地區",
       "dataDate": "2026-12-27",
       "mint": 12.0,
-      "maxt": 21.0
+      "maxt": 19.0
     },
     {
       "regionName": "南部地區",
       "dataDate": "2026-12-28",
-      "mint": 14.0,
+      "mint": 12.0,
       "maxt": 23.0
     },
     {
       "regionName": "南部地區",
       "dataDate": "2026-12-29",
-      "mint": 15.0,
-      "maxt": 24.0
+      "mint": 16.0,
+      "maxt": 25.0
     },
     {
       "regionName": "東北部地區",
       "dataDate": "2026-12-23",
-      "mint": 16.0,
-      "maxt": 24.0
-    },
-    {
-      "regionName": "東北部地區",
-      "dataDate": "2026-12-24",
-      "mint": 18.0,
+      "mint": 20.0,
       "maxt": 23.0
     },
     {
       "regionName": "東北部地區",
+      "dataDate": "2026-12-24",
+      "mint": 19.0,
+      "maxt": 22.0
+    },
+    {
+      "regionName": "東北部地區",
       "dataDate": "2026-12-25",
-      "mint": 14.0,
-      "maxt": 21.0
+      "mint": 13.0,
+      "maxt": 20.0
     },
     {
       "regionName": "東北部地區",
       "dataDate": "2026-12-26",
       "mint": 10.0,
-      "maxt": 15.0
+      "maxt": 14.0
     },
     {
       "regionName": "東北部地區",
@@ -438,26 +438,26 @@
     {
       "regionName": "東北部地區",
       "dataDate": "2026-12-28",
-      "mint": 11.0,
-      "maxt": 19.0
+      "mint": 9.0,
+      "maxt": 18.0
     },
     {
       "regionName": "東北部地區",
       "dataDate": "2026-12-29",
-      "mint": 12.0,
+      "mint": 13.0,
       "maxt": 21.0
     },
     {
       "regionName": "東部地區",
       "dataDate": "2026-12-23",
-      "mint": 19.0,
-      "maxt": 24.0
+      "mint": 21.0,
+      "maxt": 23.0
     },
     {
       "regionName": "東部地區",
       "dataDate": "2026-12-24",
       "mint": 20.0,
-      "maxt": 23.0
+      "maxt": 24.0
     },
     {
       "regionName": "東部地區",
@@ -475,25 +475,25 @@
       "regionName": "東部地區",
       "dataDate": "2026-12-27",
       "mint": 12.0,
-      "maxt": 15.0
+      "maxt": 14.0
     },
     {
       "regionName": "東部地區",
       "dataDate": "2026-12-28",
-      "mint": 13.0,
-      "maxt": 18.0
+      "mint": 12.0,
+      "maxt": 19.0
     },
     {
       "regionName": "東部地區",
       "dataDate": "2026-12-29",
-      "mint": 15.0,
-      "maxt": 21.0
+      "mint": 16.0,
+      "maxt": 22.0
     },
     {
       "regionName": "東南部地區",
       "dataDate": "2026-12-23",
-      "mint": 20.0,
-      "maxt": 25.0
+      "mint": 22.0,
+      "maxt": 24.0
     },
     {
       "regionName": "東南部地區",
@@ -510,26 +510,26 @@
     {
       "regionName": "東南部地區",
       "dataDate": "2026-12-26",
-      "mint": 14.0,
+      "mint": 15.0,
       "maxt": 19.0
     },
     {
       "regionName": "東南部地區",
       "dataDate": "2026-12-27",
       "mint": 14.0,
-      "maxt": 18.0
+      "maxt": 17.0
     },
     {
       "regionName": "東南部地區",
       "dataDate": "2026-12-28",
-      "mint": 15.0,
-      "maxt": 21.0
+      "mint": 14.0,
+      "maxt": 22.0
     },
     {
       "regionName": "東南部地區",
       "dataDate": "2026-12-29",
-      "mint": 17.0,
-      "maxt": 23.0
+      "mint": 18.0,
+      "maxt": 24.0
     }
   ]
 }
